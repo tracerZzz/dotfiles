@@ -1666,6 +1666,10 @@
 	<true/>
 	<key>HotkeyMigratedFromSingleToMulti</key>
 	<true/>
+	<key>NeverWarnAboutShortLivedSessions_BB08DD54-C376-4903-B43B-2C50FF11357F</key>
+	<true/>
+	<key>NeverWarnAboutShortLivedSessions_BB08DD54-C376-4903-B43B-2C50FF11357F_selection</key>
+	<integer>0</integer>
 	<key>New Bookmarks</key>
 	<array>
 		<dict>
@@ -4038,5 +4042,7 @@
 	<integer>0</integer>
 	<key>VisualIndicatorForEsc</key>
 	<false/>
+	<key>findMode_iTerm</key>
+	<integer>0</integer>
 </dict>
 </plist>
